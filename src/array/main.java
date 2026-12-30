@@ -15,6 +15,7 @@ public class main {
        int result = arr.linearSearch(a2 , 4);
        if(result!=-1)
         System.out.println("found at"+ result);
+
         else
             System.out.println("not found");
 
